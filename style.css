@@ -1,0 +1,40 @@
+.d-block {
+  border-radius: 50%;
+}
+
+#firsttone {
+  text-align: center;
+  background-color: #E8E8E8;
+}
+
+#secondtone {
+  text-align: center;
+  background-color: #E8E8E8;
+}
+
+#thirdtone {
+  background-color: #BBBFCA;
+}
+
+#fourthtone {
+  background-color: #495464;
+  max-width: 100%;
+}
+
+#fifthtone {
+    text-align: center;
+    background-color: #E8E8E8;
+    max-width: 100%;
+}
+
+.skilllist {
+  list-style: none;
+}
+
+* {
+  font-family: "Inter", sans-serif;
+  font-optical-sizing: auto;
+}
+
+
+
